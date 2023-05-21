@@ -1,5 +1,3 @@
-### 좋아요, 팔로우 시 db 과부화 걸리는 현상
-
 성능 테스트를 하다가 좋아요를 하는데 tps가 계속 한 자리에 그치다가 vuser를 높이니까 아예 tps가 0을 찍으면서 성능 테스트가 멈춰버린 경우가 있었습니다.<br>
 ![image](https://github.com/wlsh44/sns/assets/49276666/5736bca7-f78d-421e-b180-f6034d19e8a4)
 
@@ -19,25 +17,4 @@ public boolean isLikedBy(Member member) {
 좋아요 취소와 팔로우도 마찬가지로 비슷한 코드가 존재했기 때문에 모두 service 영역에서 체크하는 방식으로 수정을 하게 되었습니다.<br>
 ![image](https://github.com/wlsh44/sns/assets/49276666/4a2c008a-4b03-47ca-b223-e8020b72be42)
 수정 후 좋아요를 누른 사람이 많은 상황에서도 정상적으로 성능 테스트가 이뤄지는 것을 볼 수 있었습니다.
-
-### firstResult/maxResults specified with collection fetch; applying in memory!
-
-타임라인 쿼리에서 N + 1 문제가 발생하였고, 이를 해결하기 위해 join fetch를 사용했습니다.<br>
-그리고 성능 테스트를 돌렸는데 오히려 이전보다 더 안 좋은 결과가 나오는 결과를 얻게 되었습니다.<br>
-
-|vuser = 1|수정 이전|fetch 수정 이후|
-|---|---|---|
-|TPS|26.9|19.5|
-|MTT|36.97|51.15|
-
-차이가 적다는 것을 감안하더라도 vuser가 1이라는 것을 생각하면 문제가 있다고 판단을 했고, 문제를 확인하다가 열심히 살려달라고 외치는 로그창을 보게 되었습니다.<br>
-![image](https://github.com/wlsh44/sns/assets/49276666/0fc03c39-e39a-4006-9332-76d82becea44)
-fetch 결과가 memory에 쌓인다는 경고 로그였고, 예전에 fetch join과 페이징 쿼리를 함께 하면 fetch join이 제대로 되지 않는다는 강의 내용이 문득 생각났습니다.<br>
-이걸 생각하고 나서야 노트북 펜이 엄청 돌아가는 상황이 이해가 되었습니다.<br>
-
-그래서 batch 설정을 통해 쿼리문을 다시 수정했고, 기대한대로 좋은 결과를 얻을 수 있었습니다.<br>
-|vuser = 1|수정 이전|batch 수정 이후|
-|---|---|---|
-|TPS|26.9|46.9|
-|MTT|36.97|21.04|
 
