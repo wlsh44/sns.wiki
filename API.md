@@ -33,7 +33,7 @@ Request GET /members/profile?username={username}
 Response 200
 {
 	"id": int,
-  "nickname": string,
+ 	"username": string,
 	"profileImage": string,
 	"name": string,
 	"biography": string,
@@ -209,6 +209,141 @@ body
 {
 	"content": string"
 }
+```
+
+```javascript
+Response 200
+```
+
+### 특정 게시글 조회
+
+```javascript
+Request GET /posts/{postId}
+```
+
+```javascript
+Response 200
+{
+	"id": int,
+	"authorId": int,
+	"authorUsername": string,
+	"authorProfile": string,
+	"images": [
+		"imageUrl": string,
+		"imageUrl": string
+	],
+	"likeCnt": int,
+	"content": string,
+	"createdAt": yyyy-MM-dd'T'HH:mm:ss,
+	"isLike": boolean
+}
+```
+
+### 게시글 삭제
+
+```javascript
+Request DELETE /posts
+```
+
+```javascript
+Response 200
+```
+
+### 좋아요
+
+```javascript
+Request POST /posts/{postId}/like
+```
+
+```javascript
+Response 200
+```
+
+### 좋아요 취소
+
+```javascript
+Request DELETE /posts/{postId}/like
+```
+
+```javascript
+Response 200
+```
+
+### 댓글 조회
+
+```javascript
+Request GET /posts/{postId}/comments?page={page}
+```
+
+```javascript
+Response 200
+{
+	"comments": [
+		{
+			"id": int
+			"authorId": int,
+			"authorProfile": string,
+			"authorUsername": string,
+			"content": string,
+			"createdAt": yyyy-MM-dd'T'HH:mm:ss
+			"content": string
+		}
+	],
+	"last": boolean,
+	"offset": int
+}
+```
+
+### 댓글 작성
+
+```javascript
+Request POST /posts/{postId}/comments
+{
+	"content": string
+}
+```
+
+```javascript
+Response 200
+```
+
+### 댓글 삭제
+
+```javascript
+Request DELETE /posts/{postId}/comments
+```
+
+```javascript
+Response 200
+```
+
+## Alarm
+
+### 알람 조회
+
+```javascript
+Request GET /alarms?page={page}
+```
+
+```javascript
+Response 200
+{
+	"alarms": [
+		{
+			"id": int,
+			"text": string,
+			"read": boolean
+		}
+	],
+	"last": boolean,
+	"offset": int
+}
+```
+
+### 알람 조회
+
+```javascript
+Request POST /alarms/{alarmId}/read
 ```
 
 ```javascript
