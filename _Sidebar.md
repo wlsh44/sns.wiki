@@ -26,6 +26,6 @@
   <summary><a href="https://github.com/wlsh44/sns/wiki/%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8">성능 테스트</summary>
   <ul>
   <li><a href = "https://github.com/wlsh44/sns/wiki/%EC%B5%9C%EC%8B%A0-%ED%94%BC%EB%93%9C-%EA%B2%80%EC%83%89">최신 피드 검색</li>
-  <li><a href = ""></li>
+  <li><a href = "https://github.com/wlsh44/sns/wiki/%EC%A2%8B%EC%95%84%EC%9A%94-%EC%BA%90%EC%8B%B1">좋아요 캐싱</li>
   </ul>
 </details>
