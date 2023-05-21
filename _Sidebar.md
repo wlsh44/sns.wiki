@@ -13,8 +13,8 @@
 <details>
   <summary>트러블 슈팅</summary>
   <ul>
-  <li><a href = ""></li>
-  <li><a href = ""></li>
+  <li><a href = "https://github.com/wlsh44/sns/wiki/%EC%A2%8B%EC%95%84%EC%9A%94,-%ED%8C%94%EB%A1%9C%EC%9A%B0-%EC%8B%9C-db-%EA%B3%BC%EB%B6%80%ED%99%94-%EA%B1%B8%EB%A6%AC%EB%8A%94-%ED%98%84%EC%83%81">좋아요, 팔로우 시 db 과부화 걸리는 현상</li>
+  <li><a href = "https://github.com/wlsh44/sns/wiki/%5BWARN%5D-firstResult-maxResults-specified-with-collection-fetch;-applying-in-memory!">[WARN] firstResult maxResults specified with collection fetch; applying in memory!</li>
   <li><a href = ""></li>
   </ul>
 </details>
