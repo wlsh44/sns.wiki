@@ -14,38 +14,6 @@ Instagram과 유사한 간단한 SNS 서비스 백엔드 구현<br>
 - 성능 테스트을 경험하고, 개선을 통한 차이 확인
 - 캐싱을 적용하여 과부화가 걸릴 것이라 판단되는 시나리오의 성능 개선(진행 중)
 
-## 📌 사용 기술
-
-**Idea**
-
-![idea](https://img.shields.io/badge/IntelliJ-grey)
-
-**Development**
-
-![java](https://img.shields.io/badge/open--jdk-17-brightgreen)
-[![framework](https://img.shields.io/badge/spring%20boot-2.7.8-yellowgreen)](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-2.7-Release-Notes)
-[![build tool](https://img.shields.io/badge/gradle-7.6-orange)](https://gradle.org/)
-![ORM](https://img.shields.io/badge/JPA-grey)
-[![Rdb](https://img.shields.io/badge/MySQL-8.0-blue)](https://dev.mysql.com/doc/refman/8.0/en/)
-
-**Deploy**
-
-![cloud](https://img.shields.io/badge/Naver%20Cloud%20Platform-grey)
-![OS](https://img.shields.io/badge/ubuntu-18.04-red)
-![CI CD](https://img.shields.io/badge/Github%20Actions-grey)
-[![image](https://img.shields.io/badge/docker-latest-lightgrey)](https://hub.docker.com/r/k87913j/sns)
-
-**Test**
-
-[![Rdb](https://img.shields.io/badge/JUnit-5.0-yellow)](https://junit.org/junit5/)
-[![Rdb](https://img.shields.io/badge/mockito-5.3-yellowgreen)](https://site.mockito.org/)
-
-
-**Load Test**
-
-![load test](https://img.shields.io/badge/ngrinder-3.5-green)
-
-
 ## 📌 주요 기능
 
 - 인증 및 인가 기능
@@ -55,11 +23,6 @@ Instagram과 유사한 간단한 SNS 서비스 백엔드 구현<br>
 - 좋아요 기능
 - 알람 기능
 - 피드 기능
-
-## 📌 아키텍쳐
-
-<img width="873" alt="image" src="https://github.com/wlsh44/sns/assets/49276666/a496bb73-b8ce-4bee-b399-354ed67d6302">
-
 
 ## 📌 브랜치 및 커밋 전략
 
