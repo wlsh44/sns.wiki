@@ -249,6 +249,8 @@ Request DELETE /posts
 Response 200
 ```
 
+## Like
+
 ### 좋아요
 
 ```javascript
@@ -268,6 +270,8 @@ Request DELETE /posts/{postId}/like
 ```javascript
 Response 200
 ```
+
+## Comment
 
 ### 댓글 조회
 
