@@ -3,7 +3,7 @@
 <ul>
   <li><a href="https://github.com/wlsh44/sns/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">기술 스택</li>
   <li><a href="https://github.com/wlsh44/sns/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EB%B0%8F-CI-CD">아키텍쳐 및 CI/CD</li>
-
+  <li><a href="https://github.com/wlsh44/sns/wiki/DB-Schema">DB Schema</li>
 </ul>
 <h1>Development</h1>
 <ul>
