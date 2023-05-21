@@ -133,7 +133,7 @@ Request POST /members/device
 Response 200
 ```
 
-## 피드
+## Feed
 
 ### 유저 피드 조회
 
@@ -199,7 +199,7 @@ Response 200
 }
 ```
 
-## 게시글
+## Post
 
 ### 게시글 업로드
 
