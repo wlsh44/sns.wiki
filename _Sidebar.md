@@ -7,6 +7,7 @@
   <li><a href="https://github.com/wlsh44/sns/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EB%B0%8F-CI-CD">아키텍쳐 및 CI/CD</li>
   <li><a href="https://github.com/wlsh44/sns/wiki/DB-Schema">DB Schema</li>
   <li><a href="https://github.com/wlsh44/sns/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%B0%8F-%EC%BB%A4%EB%B0%8B-%EC%A0%84%EB%9E%B5">브랜치 및 커밋 전략</li>
+  <li><a href="https://github.com/wlsh44/sns/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%8A%A4%EC%BC%88%EB%A0%88%ED%86%A4">페이지 스켈레톤</li>
 
 </ul>
 <h1>Development</h1>
@@ -18,7 +19,6 @@
   <li><a href = ""></li>
   </ul>
 </details>
-
-<ul>
-  
-</ul>
+<details>
+  <summary><a href="https://github.com/wlsh44/sns/wiki/%ED%9A%8C%EA%B3%A0">회고</summary>
+</details>
