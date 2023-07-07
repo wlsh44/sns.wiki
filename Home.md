@@ -3,7 +3,7 @@
 ## 📌 개요
 
 Instagram과 유사한 간단한 SNS 서비스 백엔드 구현<br>
-도메인 주소: https://wlsh-sns.duckdns.org/ <br>
+~~도메인 주소: https://wlsh-sns.duckdns.org/ <br>~~
 
 <ul>
   <li><a href="https://github.com/wlsh44/sns/wiki">Home</li>
